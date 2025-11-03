@@ -5,7 +5,10 @@ DESCRIPTION:CAT2_Q1
 */
 #include <stdio.h>
 
+#include <stdio.h> 
+
 int main() {
+    int i, j;
     int scores[4][2] = {
         {65, 92},
         {84, 72},
@@ -13,11 +16,11 @@ int main() {
         {59, 67}
     };
 
-    for (int i = 0; i < 4; i++) {
-        for (int j = 0; j < 2; j++) {
+    for (i = 0; i < 4; i++) {
+        for (j = 0; j < 2; j++) {
             printf("%d ", scores[i][j]);
         }
-        printf("\n");  
+        printf("\n"); 
     }
 
     return 0;
